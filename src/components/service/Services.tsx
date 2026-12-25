@@ -33,12 +33,12 @@ const filters: { key: Filter; label: string }[] = [
 ];
 
 const projects: Project[] = [
-  { slug: "Flatbed vehicle towing", title: "Flatbed vehicle ", category: "e-commerce", label: "towing", image: "/images/img5.png", alt: "Black wool coat draped over a chrome chair beside a stone plinth" },
-  { slug: "Vehicle transportation", title: "Vehicle Transportation", category: "brand", label: "logistics", image: "/images/img4.png", alt: "Halden coffee bags and a white cup on rough stone steps" },
-  { slug: "Medium & Heavy recovery", title: "Medium & Heavy vehicle", category: "e-commerce", label: "towing", image: "/images/img3.png", alt: "Kestrel Outdoor storefront" },
-  { slug: "Assistance & breakdown recovery", title: "Breakdown, Accident & Off-road", category: "web", label: "recovery", image: "/images/img2.png", alt: "Marrow Studio website" },
-  { slug: "Wheel-lifting towing", title: "Wheel - lifting", category: "brand", label: "towing", image: "/images/img1.png", alt: "Pale Meridian brand identity" },
-  { slug: "Storage", title: "Storage Facility", category: "e-commerce", label: "Coming Soon", image: "/images/img7.png", alt: "Oakline Furniture product page" },
+  { slug: "Flatbed vehicle towing", title: "Flatbed vehicle ", category: "e-commerce", label: "towing", image: "/images/img5.PNG", alt: "Black wool coat draped over a chrome chair beside a stone plinth" },
+  { slug: "Vehicle transportation", title: "Vehicle Transportation", category: "brand", label: "logistics", image: "/images/img4.PNG", alt: "Halden coffee bags and a white cup on rough stone steps" },
+  { slug: "Medium & Heavy recovery", title: "Medium & Heavy vehicle", category: "e-commerce", label: "towing", image: "/images/img3.PNG", alt: "Kestrel Outdoor storefront" },
+  { slug: "Assistance & breakdown recovery", title: "Breakdown, Accident & Off-road", category: "web", label: "recovery", image: "/images/img2.PNG", alt: "Marrow Studio website" },
+  { slug: "Wheel-lifting towing", title: "Wheel - lifting", category: "brand", label: "towing", image: "/images/img1.PNG", alt: "Pale Meridian brand identity" },
+  { slug: "Storage", title: "Storage Facility", category: "e-commerce", label: "Coming Soon", image: "/images/img7.PNG", alt: "Oakline Furniture product page" },
 ];
 
 const pad = (n: number) => String(n).padStart(2, "0");

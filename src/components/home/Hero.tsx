@@ -71,13 +71,13 @@ export default function Hero() {
                             className="flex items-center justify-center gap-3 bg-gold px-7 py-4 font-serif font-bold text-black transition hover:bg-white"
                         >
                             24/7 Towing Services
-                            <Image src="/icons/247.png" alt="" width={24} height={24} />
+                            <Image src="/icons/247.PNG" alt="" width={24} height={24} />
                         </button>
 
                         <button
                             className="flex items-center justify-center gap-3 border border-white/20 px-7 py-4 font-serif font-semibold transition hover:border-gold hover:text-gold"
                         >
-                            <Image src="/icons/fax.png" alt="" width={24} height={24} />
+                            <Image src="/icons/fax.PNG" alt="" width={24} height={24} />
                            (437)-315-0473
 
                         </button>

@@ -27,7 +27,7 @@ export default function About(){
         <section id="about" className="py-8 lg:py-20 border-white/10 bg-[#2b2b2b]">
             <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
                 <div>
-                    <Image width={500} height={500} src="/images/truckL.jpg" alt="About Us" 
+                    <Image width={500} height={500} src="/images/truckL.JPG" alt="About Us" 
                       className="w-full h-auto shadow-lg object-cover"/>
                 </div>
 

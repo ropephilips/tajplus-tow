@@ -309,7 +309,7 @@ export default function Contact({
 
           {/* back: the address */}
           <Postcard tilt={0.9} delay={120}>
-            <Image src="/images/logo.png" alt="Logo" 
+            <Image src="/images/logo.PNG" alt="Logo" 
                 className="brightness-100 contrast-150 saturate-150 opacity-100 
                 w-200 h-200 object-cover object-center" width={200} height={200} priority 
             />

@@ -5,12 +5,12 @@ import Image from "next/image";
 
 const icos = [
     {
-        image: "/images/hero2.jpg",
+        image: "/images/hero2.JPG",
         note: "Don't get stranded",
         note2: "while we're here to serve you.",
     },
     {
-        image: "/images/hero1.jpg",
+        image: "/images/hero1.JPG",
         note: "Give us your location",
         note2: "let us handle the rest.",
     },
@@ -19,9 +19,9 @@ const icos = [
 const SLIDE_INTERVAL = 5000;
 
 const trustItems = [
-    { icon: "/icons/handshake.png", label: "Trusted service", className: "" },
-    { icon: "/icons/stopwatch.png", label: "Swift assistance when needed", className: "" },
-    { icon: "/icons/truck.png", label: "Towing solutions", className: "col-span-2 sm:col-span-1" },
+    { icon: "/icons/handshake.PNG", label: "Trusted service", className: "" },
+    { icon: "/icons/stopwatch.PNG", label: "Swift assistance when needed", className: "" },
+    { icon: "/icons/truck.PNG", label: "Towing solutions", className: "col-span-2 sm:col-span-1" },
 ];
 
 export default function Hero() {
